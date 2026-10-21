@@ -6,7 +6,7 @@ export AWS_PROFILE=default
 export COMPOSE_PROFILES=all
 
 # Run after .zprofile for all interactive shells
-export PATH=~/.local/bin:~/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/snap/bin:/usr/local/go/bin:~/go/bin:~/.local/bin:/opt/homebrew/bin
+export PATH=~/.local/bin:~/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/snap/bin:/usr/local/go/bin:~/go/bin:~/.local/bin:/opt/homebrew/bin:~/.cargo/bin
 
 
 # Options follow - https://linux.die.net/man/1/zshoptions
